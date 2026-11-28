@@ -2,7 +2,6 @@
 class Keelmark < Formula
   desc "Release checks for App Store and Google Play apps, run locally"
   homepage "https://keelmark.dev"
-  version "0.3.0"
   # Free to use; see https://github.com/DustinDoan315/keelmark-cli/blob/main/LICENSE
   license :cannot_represent
 
