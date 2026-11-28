@@ -7,23 +7,23 @@ class Keelmark < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.3.0/keelmark-darwin-arm64.tar.gz"
-      sha256 "02c99d6004bcc6c067df7dc229f51dd1295a4575dcda5bcf7bb9cf311326de92"
+      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.3.1/keelmark-darwin-arm64.tar.gz"
+      sha256 "86150bf27ca8e94697ba4d5877cbf661c5c7895b37c057cbe72c52f561422f6d"
     end
     on_intel do
-      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.3.0/keelmark-darwin-x64.tar.gz"
-      sha256 "37dda08d291646476c031051c34eecfed8947ec603bbe1927b363e75dbafeeae"
+      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.3.1/keelmark-darwin-x64.tar.gz"
+      sha256 "b4ffd43743b35f8fe0ad096c499fdb65e3e528bcfd93fe68cc05d2fdcc85e292"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.3.0/keelmark-linux-arm64.tar.gz"
-      sha256 "f76a6722140b6511310dc525928e5c9ae60db8d71455f6f88ecb34f33e329d65"
+      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.3.1/keelmark-linux-arm64.tar.gz"
+      sha256 "03db6920e17268b548b2e50262851933cb26ce5fd13ccf3f579f0a9a9e1da053"
     end
     on_intel do
-      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.3.0/keelmark-linux-x64.tar.gz"
-      sha256 "db2b75e0463eab67cfb0a7430a200e316d34af573dfac3250d17f8a25e9e8cb6"
+      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.3.1/keelmark-linux-x64.tar.gz"
+      sha256 "df1786384640aaa28c2b99daabe7122b149793d789644f3900da39164447bff0"
     end
   end
 
