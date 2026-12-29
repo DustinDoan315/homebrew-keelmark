@@ -2,28 +2,27 @@
 class Keelmark < Formula
   desc "Release checks for App Store and Google Play apps, run locally"
   homepage "https://keelmark.dev"
-  # Free to use; see https://github.com/DustinDoan315/keelmark-cli/blob/main/LICENSE
-  license :cannot_represent
+  license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.4.0/keelmark-darwin-arm64.tar.gz"
-      sha256 "a9e75447aea09f8ca01ff9fc316157b58e8cae89c2debb6ccac577d4389c550d"
+      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.5.0/keelmark-darwin-arm64.tar.gz"
+      sha256 "e9e7fbbd951abb900b645a1bd4257c90583490f56a6a42324310a25c9b12f3ae"
     end
     on_intel do
-      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.4.0/keelmark-darwin-x64.tar.gz"
-      sha256 "31ebf25d871aba4df2c9c70548ea983fe28e31125bf2c436a904af442e4bafb2"
+      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.5.0/keelmark-darwin-x64.tar.gz"
+      sha256 "22bbe1e8c913900884cb07d6a26b8249bc8c57021b2c91789a43de7b897412ee"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.4.0/keelmark-linux-arm64.tar.gz"
-      sha256 "814cd8fc719de7fb30d63f73fe4e4ae395463b9545f81d9dff91c4e5fcf5f20f"
+      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.5.0/keelmark-linux-arm64.tar.gz"
+      sha256 "743de9d81589da1963c87b7057d97301ace03c55498896b25810a8b9a76743b7"
     end
     on_intel do
-      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.4.0/keelmark-linux-x64.tar.gz"
-      sha256 "4e1cae2e96330c202007c2f327329d4ca86cea9bfd6911567cc2e0b4992f0afd"
+      url "https://github.com/DustinDoan315/keelmark-cli/releases/download/v0.5.0/keelmark-linux-x64.tar.gz"
+      sha256 "bddee97b599e89d9db3014635b825af6ad993067ffbda05f87ef8106b16b819b"
     end
   end
 
